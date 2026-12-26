@@ -10,3 +10,8 @@ __pycache__/
 
 # Python virtual environment
 .venv/
+
+# Generated experimental data
+/crowdflow_agents.csv
+/prediction_results.csv
+/simulation_output.csv
